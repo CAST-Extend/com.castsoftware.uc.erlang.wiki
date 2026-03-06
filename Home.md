@@ -18,8 +18,8 @@ The extension adds:
 
 The table below indicates the current version of the extension.
 
-- Version: `1.0.1-funcrel`
-- Date: `17/02/2026`
+- Version: `1.0.2-funcrel`
+- Date: `06/03/2026`
 - Key Notes: Erlang Universal Analyzer with application-level link computation and post-analysis content enrichment.
 
 ## 1.2 Use Cases
