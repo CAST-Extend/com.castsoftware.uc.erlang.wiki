@@ -22,6 +22,10 @@ The table below indicates the current version of the extension.
 - Date: `06/03/2026`
 - Key Notes: Erlang Universal Analyzer with application-level link computation and post-analysis content enrichment.
 
+- Version: `1.0.3`
+- Date: `17/09/2026`
+- Key Notes: Debug for install/uninstall.
+
 ## 1.2 Use Cases
 
 The extension covers the following use cases:
